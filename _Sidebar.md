@@ -1,2 +1,2 @@
 * [Home](https://github.com/iia/blue-switch-bots/wiki)
-* [Features](https://github.com/iia/blue-switch-bots/features)
+* [Features](https://github.com/iia/blue-switch-bots/Features)

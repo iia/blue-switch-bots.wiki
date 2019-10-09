@@ -1,3 +1,3 @@
-Scan
-Bots
-SMS Format
+* Scan
+* Bots
+* SMS Format

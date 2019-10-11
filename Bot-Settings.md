@@ -2,7 +2,7 @@ A bot can be configured with this dialog which is available by clicking on a bot
 
 <div align="center">
     <img
-        width="35%"
+        width="50%"
         alt="Bot Configuration"
         src="https://github.com/iia/blue-switch-bots/blob/master/.github/res/img/settings.png" />
     <p>

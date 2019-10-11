@@ -1,6 +1,6 @@
 ## Scan
 
-On the *Scan* tab swipe to initiate a scan for nearby bots. The scan takes a few seconds and lists the bots if an were found. From newly found bots list bots can be added by clicking the add button of the corresponding bot. Refer to the graphic *Scan Results*.
+On the *Scan* tab swipe to initiate a scan for nearby bots. The scan takes a few seconds and lists the bots if any were found. The bots are listed with their default name and Bluetooth MAC address. From this list bots can be added by clicking the add button of the corresponding bot. Refer to the graphic *Scan Results*.
 
 <div align="center">
     <img
@@ -13,6 +13,8 @@ On the *Scan* tab swipe to initiate a scan for nearby bots. The scan takes a few
 </div>
 
 ## Bots
+
+Currently added bots are listed in this tab. The bots are listed with name and Bluetooth MAC address with two buttons to configure or remove a bot. There is a status icon on the left. This icon indicates whether a bot is currently enabled or not.
 
 <div align="center">
     <img

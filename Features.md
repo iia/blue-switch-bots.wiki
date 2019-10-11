@@ -25,7 +25,6 @@ Currently added bots are listed in this tab. The bots are listed with name and B
         <b>List of Bots.</b>
     </p>
 </div>
-
 <div align="center">
     <img
         width="35%"

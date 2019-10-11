@@ -4,7 +4,7 @@ Currently added bots are listed in this tab. The bots are listed with their name
 
 <div align="center">
     <img
-        width="45%"
+        width="50%"
         alt="List of Bots"
         src="https://github.com/iia/blue-switch-bots/blob/master/.github/res/img/bots.png" />
     <p>

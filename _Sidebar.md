@@ -1,3 +1,6 @@
 * [Home](https://github.com/iia/blue-switch-bots/wiki)
 * [Features](https://github.com/iia/blue-switch-bots/wiki/Features)
+  * [Scan](https://github.com/iia/blue-switch-bots/wiki/Scan)
+  * [Bots](https://github.com/iia/blue-switch-bots/wiki/Bots)
+  * [Bot Settings](https://github.com/iia/blue-switch-bots/wiki/Bot-Settings)
   * [SMS Format](https://github.com/iia/blue-switch-bots/wiki/SMS-Format)

@@ -2,7 +2,7 @@ On the *Scan* tab swipe to initiate a scan for nearby bots. The scan takes a few
 
 <div align="center">
     <img
-        width="40%"
+        width="50%"
         alt="Scan Results"
         src="https://github.com/iia/blue-switch-bots/blob/master/.github/res/img/scan.png" />
     <p>

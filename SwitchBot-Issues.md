@@ -1,0 +1,1 @@
+* Currently SwitchBot security APIs are not opened to the public. As a result this app will not work with bots which have password enabled using the SwitchBot app.

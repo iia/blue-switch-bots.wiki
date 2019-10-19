@@ -4,3 +4,4 @@
   * [Bots](https://github.com/iia/blue-switch-bots/wiki/Bots)
   * [Bot Settings](https://github.com/iia/blue-switch-bots/wiki/Bot-Settings)
   * [SMS Format](https://github.com/iia/blue-switch-bots/wiki/SMS-Format)
+* [Home](https://github.com/iia/blue-switch-bots/wiki/SwitchBot-Issues)
